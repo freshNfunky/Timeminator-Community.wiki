@@ -1,0 +1,1 @@
+Timeminator Community · MIT · [Source](https://github.com/freshNfunky/Timeminator-Community) · [Releases](https://github.com/freshNfunky/Timeminator-Community/releases) · [Pro](https://timeminator.felixschaller.com)
